@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<meta name="theme-color" content="#1400A0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta property="og:title" content="DISCO - CencoPay Junio 2026">
+<meta property="og:description" content="Acciones promocionales CencoPay Crédito y Cuenta para DISCO - Junio 2026.">
+<meta property="og:type" content="website">
+<title>DISCO CencoPay - Junio 2026</title>
+<style>
+
+  :root { --cp-blue:#1400A0; --cp-cyan:#00B4D8; --cp-ambas:#7C3AED; --disco-red:#E31E24; }
+  body { background:#f0f2f5; color:#1a1a1a; }
+  .main-header { background:linear-gradient(135deg,#1400A0,#0d006b); color:#fff; box-shadow:0 4px 20px rgba(20,0,160,0.25); }
+  .main-header .badge { background:rgba(255,255,255,0.18); }
+  .day-nav { background:#fff; box-shadow:0 2px 12px rgba(0,0,0,0.08); }
+  .day-nav a { color:#aaa; background:#f5f5f5; }
+  .day-nav a.has-promo { color:var(--cp-blue); background:#e8e0ff; }
+  .day-nav a:hover { background:#ddd5ff; color:var(--cp-blue); }
+  .day-header .day-badge { background:var(--cp-blue); color:#fff; box-shadow:0 2px 8px rgba(20,0,160,0.2); }
+  .perm-badge { background:linear-gradient(135deg,var(--cp-blue),#3b24c4) !important; }
+  .cup-badge { background:linear-gradient(135deg,#e65100,#ff8f00) !important; }
+  .day-header .day-info { color:#888; }
+  .promo-card { background:#fff; box-shadow:0 1px 3px rgba(0,0,0,0.06),0 4px 16px rgba(0,0,0,0.05); }
+  .promo-card:hover { box-shadow:0 4px 12px rgba(0,0,0,0.1),0 8px 28px rgba(0,0,0,0.08); }
+  .promo-card.credito { border-left-color:var(--cp-blue); }
+  .promo-card.cuenta { border-left-color:var(--cp-cyan); }
+  .promo-card.ambas { border-left-color:var(--cp-ambas); }
+  .brand-tag.credito-tag { background:var(--cp-blue); color:#fff; }
+  .brand-tag.cuenta-tag { background:var(--cp-cyan); color:#fff; }
+  .brand-tag.ambas-tag { background:var(--cp-ambas); color:#fff; }
+  .discount.credito-c { color:var(--cp-blue); }
+  .discount.cuenta-c { color:var(--cp-cyan); }
+  .discount.ambas-c { color:var(--cp-ambas); }
+  .detail-row { color:#333; }
+  .exclusion-ref { color:#e65100; background:#fff3e0; }
+  .exclusion-ref:hover { background:#ffe0b2; }
+  .csi-table th { background:var(--cp-blue); color:#fff; }
+  .csi-table td { border-bottom:1px solid #f0f0f0; }
+  .csi-table tr:nth-child(even) td { background:#f5f0ff; }
+  .csi-table .csi-num { color:var(--cp-blue); }
+  .cp-explainer { background:linear-gradient(135deg,#ede7f6,#e3f2fd); border:2px solid var(--cp-blue); box-shadow:0 2px 12px rgba(20,0,160,0.06); }
+  .cp-explainer:hover { box-shadow:0 4px 20px rgba(20,0,160,0.1); }
+  .cp-explainer h3 { color:var(--cp-blue); }
+  .credito-box { background:rgba(20,0,160,0.08); border:1px solid rgba(20,0,160,0.15); }
+  .credito-box .cp-box-title { color:var(--cp-blue); }
+  .cuenta-box { background:rgba(0,180,216,0.08); border:1px solid rgba(0,180,216,0.15); }
+  .cuenta-box .cp-box-title { color:var(--cp-cyan); }
+  .cp-box-desc { color:#666; }
+  .exclusions-section { background:#fff3e0; border:1px solid #ffe0b2; }
+  .exclusions-section h3 { color:#e65100; }
+  .exclusions-section p { color:#bf360c; }
+  .no-promo { background:#fff; border-left-color:#e0e0e0; color:#bbb; box-shadow:0 1px 3px rgba(0,0,0,0.04); }
+  .no-promo .only-perm { color:var(--cp-blue); font-weight:600; }
+  .main-footer { color:#999; }
+  .main-footer .loc { font-weight:700; color:var(--disco-red); }
+
+
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.5; -webkit-font-smoothing: antialiased; min-height: 100vh;
+  }
+  @keyframes fadeInUp { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:translateY(0); } }
+  @keyframes slideDown { from { opacity:0; transform:translateY(-20px); } to { opacity:1; transform:translateY(0); } }
+  @keyframes shimmer { 0% { transform:translateX(-100%); } 100% { transform:translateX(100%); } }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration:0.01ms !important; transition-duration:0.01ms !important; } }
+  .anim-card { animation: fadeInUp 0.5s ease both; }
+  .main-header { animation: slideDown 0.4s ease both; padding: 24px 16px 16px; text-align: center; }
+  .main-header img { height:70px; width:70px; display:block; margin:0 auto 6px; border-radius:50%; border:3px solid #fff; object-fit:cover; transition:transform 0.3s ease; }
+  .main-header img:hover { transform:scale(1.05); }
+  .main-header .subtitle { font-size:clamp(0.9rem,3vw,1.2rem); font-weight:800; opacity:0.95; margin-top:4px; }
+  .main-header .badge { display:inline-block; border-radius:20px; padding:5px 16px; font-size:clamp(0.9rem,2.5vw,1.1rem); font-weight:800; margin-top:8px; }
+  .day-nav { position:sticky; top:0; z-index:100; display:flex; justify-content:center; gap:4px; padding:8px 8px; }
+  .day-nav a { text-decoration:none; font-size:0.7rem; font-weight:700; padding:7px 6px; border-radius:20px; min-width:36px; min-height:34px; display:flex; align-items:center; justify-content:center; flex:1; max-width:55px; transition:all 0.25s ease; will-change:transform; }
+  .day-nav a:hover { transform:translateY(-2px); }
+  .day-nav a:active { transform:scale(0.95); }
+  .main-content { width:100%; max-width:900px; margin:0 auto; }
+  .day-section { margin:14px 10px; scroll-margin-top:56px; }
+  .day-header { display:flex; align-items:center; gap:8px; margin-bottom:10px; }
+  .day-header .day-badge { font-size:clamp(0.85rem,3vw,1.05rem); font-weight:800; padding:7px 14px; border-radius:12px; text-transform:uppercase; letter-spacing:1px; white-space:nowrap; transition:transform 0.2s ease; }
+  .day-header .day-badge:hover { transform:scale(1.03); }
+  .day-header .day-info { font-size:0.75rem; }
+  .promo-cards-grid { display:flex; flex-direction:column; gap:10px; }
+  .promo-card { border-radius:14px; padding:14px; border-left:5px solid #ccc; overflow:hidden; transition:transform 0.25s ease, box-shadow 0.25s ease; will-change:transform; }
+  .promo-card:hover { transform:translateY(-3px); }
+  .promo-card .brand-tag { display:inline-block; font-size:0.62rem; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; padding:3px 8px; border-radius:6px; margin-bottom:6px; transition:transform 0.2s ease; }
+  .brand-tag:hover { transform:scale(1.05); }
+  .promo-card .discount { font-size:clamp(1.8rem,8vw,2.4rem); font-weight:900; line-height:1; margin-bottom:4px; }
+  .promo-card .promo-title { font-size:0.88rem; font-weight:700; margin-bottom:8px; }
+  .detail-row { display:flex; gap:5px; align-items:flex-start; font-size:0.78rem; margin-bottom:4px; }
+  .detail-row .icon { flex-shrink:0; font-size:0.82rem; width:20px; text-align:center; }
+  .detail-row .detail-text { flex:1; }
+  .detail-row .detail-label { font-weight:600; }
+  .exclusion-ref { display:inline-flex; align-items:center; gap:4px; font-size:0.7rem; padding:3px 8px; border-radius:6px; margin-top:6px; text-decoration:none; transition:all 0.2s ease; }
+  .csi-table { width:100%; border-collapse:collapse; margin-top:8px; font-size:0.75rem; }
+  .csi-table th { padding:7px 5px; text-align:center; font-size:0.68rem; text-transform:uppercase; }
+  .csi-table td { padding:7px 5px; text-align:center; }
+  .csi-table .csi-num { font-weight:900; font-size:0.9rem; }
+  .csi-table .cat-name { text-align:left; font-size:0.72rem; }
+  .cp-explainer { margin:10px; border-radius:14px; padding:12px 14px; transition:transform 0.25s ease, box-shadow 0.25s ease; }
+  .cp-explainer:hover { transform:translateY(-2px); }
+  .cp-explainer h3 { font-size:0.82rem; margin-bottom:8px; }
+  .cp-grid { display:grid; grid-template-columns:1fr 1fr; gap:6px; }
+  .cp-box { border-radius:10px; padding:10px 8px; text-align:center; }
+  .cp-box-title { font-weight:800; font-size:0.82rem; margin-bottom:3px; }
+  .cp-box-desc { font-size:0.68rem; }
+  .no-promo { border-radius:14px; padding:12px; text-align:center; font-size:0.8rem; border-left:5px solid transparent; transition:transform 0.25s ease; }
+  .no-promo:hover { transform:translateY(-2px); }
+  .exclusions-section { margin:14px 10px; border-radius:14px; padding:12px 14px; scroll-margin-top:56px; }
+  .exclusions-section h3 { font-size:0.82rem; margin-bottom:6px; }
+  .exclusions-section p { font-size:0.75rem; line-height:1.6; }
+  .main-footer { text-align:center; padding:18px 16px 28px; font-size:0.72rem; }
+  @media (max-width:360px) { .day-nav a { padding:5px 3px; font-size:0.6rem; min-width:30px; } .cp-grid { grid-template-columns:1fr; } }
+  @media (min-width:480px) { .main-header { padding:28px 20px 20px; } .main-header img { height:85px; width:85px; } .cp-explainer,.day-section,.exclusions-section { margin-left:16px; margin-right:16px; } .promo-card { padding:16px; } .day-nav a { font-size:0.76rem; padding:8px 10px; min-width:42px; max-width:65px; } }
+  @media (min-width:768px) { .main-header { padding:32px 24px 22px; } .main-header img { height:90px; width:90px; border-width:4px; } .day-nav { padding:10px 16px; gap:6px; } .day-nav a { font-size:0.8rem; padding:8px 14px; max-width:75px; } .promo-cards-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:12px; } .promo-card.full-width { grid-column:1/-1; } .day-section { margin:18px 20px; } .cp-explainer,.exclusions-section { margin-left:20px; margin-right:20px; } .detail-row { font-size:0.82rem; } }
+  @media (min-width:1024px) { .main-content { max-width:900px; margin:0 auto; } .main-header img { height:95px; width:95px; } .day-nav { max-width:900px; margin-left:auto; margin-right:auto; border-radius:0 0 14px 14px; } .day-nav a { max-width:85px; font-size:0.82rem; } }
+  @media (min-width:1200px) { .main-content { max-width:960px; } }
+
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="main-header">
+  <img src="data:image/png;base64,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" alt="DISCO">
+  <div class="subtitle">CencoPay · Acciones Promocionales</div>
+  <div class="badge">📅 Junio 2026</div>
+</header>
+
+<!-- STICKY NAV -->
+<nav class="day-nav">
+  <a href="#perm" class="has-promo">CSI</a>
+  <a href="#lun" class="has-promo">LUN</a>
+  <a href="#mar" class="has-promo">MAR</a>
+  <a href="#mie" class="has-promo">MIÉ</a>
+  <a href="#jue" class="has-promo">JUE</a>
+  <a href="#vie" class="has-promo">VIE</a>
+  <a href="#sab">SÁB</a>
+  <a href="#cup" class="has-promo">🎫</a>
+</nav>
+
+<main class="main-content">
+
+<!-- CENCOPAY EXPLAINER -->
+<div class="cp-explainer anim-card" style="animation-delay:0.1s;">
+  <h3>💳 ¿Cómo identificar cada medio de pago?</h3>
+  <div class="cp-grid">
+    <div class="cp-box credito-box">
+      <div class="cp-box-title">CencoPay Crédito</div>
+      <div class="cp-box-desc">Tarjeta física en línea de cajas · Cuotas sin interés disponibles</div>
+    </div>
+    <div class="cp-box cuenta-box">
+      <div class="cp-box-title">CencoPay Cuenta</div>
+      <div class="cp-box-desc">Pago por QR / App CencoPay · Sin cuotas, reintegros y descuentos</div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== PERMANENTES: CSI ==================== -->
+<section class="day-section" id="perm">
+  <div class="day-header"><div class="day-badge perm-badge">💳 Cuotas Sin Interés</div><div class="day-info">CencoPay Crédito · Vigente todo el mes</div></div>
+
+  <!-- TODA LA COMPRA -->
+  <div class="promo-card credito anim-card" style="animation-delay:0.1s;">
+    <span class="brand-tag credito-tag">CRÉDITO</span>
+    <div class="promo-title">Toda la compra · CSI</div>
+    <table class="csi-table">
+      <thead><tr><th>Cuotas</th><th>Días</th><th>Canal</th></tr></thead>
+      <tbody>
+        <tr><td class="csi-num">3 CSI</td><td>Lunes a Jueves</td><td>🏪 Presencial + 🌐 Web</td></tr>
+        <tr><td class="csi-num">3 CSI</td><td>Todos los días</td><td>🌐 Exclusivo Web</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- NON FOOD -->
+  <div class="promo-card credito anim-card" style="animation-delay:0.15s;">
+    <span class="brand-tag credito-tag">CRÉDITO</span>
+    <div class="promo-title">Non Food · CSI</div>
+    <div class="detail-row"><span class="icon">🏪</span><span class="detail-text"><span class="detail-label">Canal:</span> Presencial + Web</span></div>
+    <table class="csi-table">
+      <thead><tr><th style="text-align:left;">Categoría</th><th>Cuotas</th></tr></thead>
+      <tbody>
+        <tr><td class="cat-name">Librería, Mochilas, Indumentaria, Marroquinería, Mantas, Frazadas, Acolchados, Almohadones, Almohadas, Sábanas, Camas Infantiles</td><td class="csi-num">3 y 6</td></tr>
+        <tr><td class="cat-name">Platos, Copas, Vasos, Jarros, Tazas, Termos, Cocción, Tenders, Tablas de planchar</td><td class="csi-num">3 y 6</td></tr>
+        <tr><td class="cat-name">Rodados, Monopatines Eléctricos, Parrillas, Fogoneros, Camping, Piscinas, Muebles Interior/Exterior</td><td class="csi-num">3 y 6</td></tr>
+        <tr><td class="cat-name">Muebles de Exterior</td><td class="csi-num">12</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ELECTRO -->
+  <div class="promo-card credito anim-card" style="animation-delay:0.2s;">
+    <span class="brand-tag credito-tag">CRÉDITO</span>
+    <div class="promo-title">🔌 Electro · CSI</div>
+    <table class="csi-table">
+      <thead><tr><th>Cuotas</th><th style="text-align:left;">Detalle</th><th>Canal</th></tr></thead>
+      <tbody>
+        <tr><td class="csi-num">3 y 6</td><td class="cat-name">Electrodomésticos</td><td>🏪 + 🌐</td></tr>
+        <tr><td class="csi-num">12</td><td class="cat-name">Electrodomésticos <small>(excl. Peq. Electros, Ventilación, Calefacción)</small></td><td>🏪 + 🌐</td></tr>
+        <tr><td class="csi-num">18</td><td class="cat-name">Electrodomésticos <small>(excl. Peq. Electros, Calefacción)</small></td><td>🌐 Online</td></tr>
+        <tr><td class="csi-num">24</td><td class="cat-name">Electrodomésticos <small>(excl. Peq. Electros, Calefacción)</small></td><td>🌐 Online</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- CATÁLOGO JUMBO+ -->
+  <div class="promo-card credito anim-card" style="animation-delay:0.25s;">
+    <span class="brand-tag credito-tag">CRÉDITO</span>
+    <div class="promo-title">⭐ Catálogo Jumbo+ · CSI</div>
+    <div class="detail-row"><span class="icon">🏪</span><span class="detail-text"><span class="detail-label">Canal:</span> Presencial + Web</span></div>
+    <table class="csi-table">
+      <thead><tr><th>Cuotas</th><th style="text-align:left;">Detalle</th></tr></thead>
+      <tbody>
+        <tr><td class="csi-num">3 y 6</td><td class="cat-name">Canje de productos</td></tr>
+        <tr><td class="csi-num">12</td><td class="cat-name">Exclusivo socios <b>PRIME</b></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ==================== LUNES ==================== -->
+<section class="day-section" id="lun">
+  <div class="day-header"><div class="day-badge">Lunes</div><div class="day-info">2 promociones</div></div>
+  <div class="promo-cards-grid">
+    <div class="promo-card ambas anim-card" style="animation-delay:0.1s;">
+      <span class="brand-tag ambas-tag">CRÉDITO + CUENTA</span>
+      <div class="discount ambas-c">25%</div>
+      <div class="promo-title">Reintegro en toda la compra</div>
+      <div class="detail-row"><span class="icon">💳</span><span class="detail-text"><span class="detail-label">Medio:</span> Tarjeta Física + QR</span></div>
+      <div class="detail-row"><span class="icon">🏪</span><span class="detail-text"><span class="detail-label">Canal:</span> Presencial + Web</span></div>
+      <div class="detail-row"><span class="icon">💰</span><span class="detail-text"><span class="detail-label">Tope:</span> $15.000</span></div>
+      <a href="#exclusiones" class="exclusion-ref">⚠️ Aplican exclusiones estándar</a>
+    </div>
+    <div class="promo-card ambas anim-card" style="animation-delay:0.15s;">
+      <span class="brand-tag ambas-tag">CRÉDITO + CUENTA</span>
+      <div class="discount ambas-c">20%</div>
+      <div class="promo-title">Dto. en Rotisería y Panadería</div>
+      <div class="detail-row"><span class="icon">🏪</span><span class="detail-text"><span class="detail-label">Canal:</span> Presencial + Web</span></div>
+      <div class="detail-row"><span class="icon">💰</span><span class="detail-text"><span class="detail-label">Tope:</span> $5.000</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== MARTES ==================== -->
+<section class="day-section" id="mar">
+  <div class="day-header"><div class="day-badge">Martes</div><div class="day-info">2 promociones</div></div>
+  <div class="promo-cards-grid">
+    <div class="promo-card ambas anim-card" style="animation-delay:0.1s;">
+      <span class="brand-tag ambas-tag">CRÉDITO + CUENTA</span>
+      <div class="discount ambas-c">20%</div>
+      <div class="promo-title">Dto. en Galletitas, Golosinas y Chocolates</div>
+      <div class="detail-row"><span class="icon">🏪</span><span class="detail-text"><span class="detail-label">Canal:</span> Presencial + Web</span></div>
+      <div class="detail-row"><span class="icon">💰</span><span class="detail-text"><span class="detail-label">Tope:</span> $10.000</span></div>
+    </div>
+    <div class="promo-card ambas anim-card" style="animation-delay:0.15s;">
+      <span class="brand-tag ambas-tag">CRÉDITO + CUENTA</span>
+      <div class="discount ambas-c">20%</div>
+      <div class="promo-title">Dto. en Rotisería y Panadería</div>
+      <div class="detail-row"><span class="icon">🏪</span><span class="detail-text"><span class="detail-label">Canal:</span> Presencial + Web</span></div>
+      <div class="detail-row"><span class="icon">💰</span><span class="detail-text"><span class="detail-label">Tope:</span> $5.000</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== MIÉRCOLES ==================== -->
+<section class="day-section" id="mie">
+  <div class="day-header"><div class="day-badge">Miércoles</div><div class="day-info">3 promociones</div></div>
+  <div class="promo-cards-grid">
+    <div class="promo-card credito anim-card" style="animation-delay:0.1s;">
+      <span class="brand-tag credito-tag">CRÉDITO</span>
+      <div class="discount credito-c">15%</div>
+      <div class="promo-title">Dto. Jubilados · Toda la compra</div>
+      <div class="detail-row"><span class="icon">👤</span><span class="detail-text"><span class="detail-label">Exclusivo:</span> Jubilados CencoPay Crédito · <b>Córdoba</b></span></div>
+      <div class="detail-row"><span class="icon">💳</span><span class="detail-text"><span class="detail-label">Medio:</span> Tarjeta Física</span></div>
+      <div class="detail-row"><span class="icon">🏪</span><span class="detail-text"><span class="detail-label">Canal:</span> Presencial + Web</span></div>
+      <a href="#exclusiones" class="exclusion-ref">⚠️ Aplican exclusiones estándar</a>
+    </div>
+    <div class="promo-card credito anim-card" style="animation-delay:0.15s;">
+      <span class="brand-tag credito-tag">CRÉDITO</span>
+      <div class="discount credito-c">20%</div>
+      <div class="promo-title">Dto. + 3 CSI · Toda la compra</div>
+      <div class="detail-row"><span class="icon">🌐</span><span class="detail-text"><span class="detail-label">Canal:</span> <b>Exclusivo Web</b></span></div>
+      <div class="detail-row"><span class="icon">⚠️</span><span class="detail-text">Excluye Electro</span></div>
+    </div>
+    <div class="promo-card ambas anim-card" style="animation-delay:0.2s;">
+      <span class="brand-tag ambas-tag">CRÉDITO + CUENTA</span>
+      <div class="discount ambas-c">20%</div>
+      <div class="promo-title">Dto. en Rotisería y Panadería</div>
+      <div class="detail-row"><span class="icon">🏪</span><span class="detail-text"><span class="detail-label">Canal:</span> Presencial + Web</span></div>
+      <div class="detail-row"><span class="icon">💰</span><span class="detail-text"><span class="detail-label">Tope:</span> $5.000</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== JUEVES ==================== -->
+<section class="day-section" id="jue">
+  <div class="day-header"><div class="day-badge">Jueves</div><div class="day-info">4 promociones · ¡Mejor día!</div></div>
+  <div class="promo-cards-grid">
+    <div class="promo-card credito anim-card" style="animation-delay:0.1s;">
+      <span class="brand-tag credito-tag">CRÉDITO</span>
+      <div class="discount credito-c">25%</div>
+      <div class="promo-title">Dto. + 3 CSI · Secciones Food</div>
+      <div class="detail-row"><span class="icon">🛒</span><span class="detail-text"><span class="detail-label">Secciones:</span> Galletitas, Bebidas sin alcohol, Perfumería, Limpieza</span></div>
+      <div class="detail-row"><span class="icon">🏪</span><span class="detail-text"><span class="detail-label">Canal:</span> Presencial + Web</span></div>
+    </div>
+    <div class="promo-card credito anim-card" style="animation-delay:0.15s;">
+      <span class="brand-tag credito-tag">CRÉDITO</span>
+      <div class="discount credito-c">15%</div>
+      <div class="promo-title">Dto. + 12 CSI · Electro</div>
+      <div class="detail-row"><span class="icon">🔌</span><span class="detail-text"><span class="detail-label">Aplica:</span> Electrodomésticos <small>(excl. Peq. Electros y Calefacción)</small></span></div>
+      <div class="detail-row"><span class="icon">🏪</span><span class="detail-text"><span class="detail-label">Canal:</span> Presencial + Web</span></div>
+    </div>
+    <div class="promo-card credito full-width anim-card" style="animation-delay:0.2s;">
+      <span class="brand-tag credito-tag">CRÉDITO</span>
+      <div class="promo-title">🔌 Electro · CSI exclusivo Jueves</div>
+      <div class="detail-row"><span class="icon">🏪</span><span class="detail-text"><span class="detail-label">Canal:</span> Presencial + Web</span></div>
+      <table class="csi-table">
+        <thead><tr><th>Cuotas</th><th style="text-align:left;">Detalle</th></tr></thead>
+        <tbody>
+          <tr><td class="csi-num">18 CSI</td><td class="cat-name">Electrodomésticos <small>(excl. Peq. Electros y Calefacción)</small></td></tr>
+          <tr><td class="csi-num">24 CSI</td><td class="cat-name">Electrodomésticos <small>(excl. Peq. Electros y Calefacción)</small></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="promo-card ambas anim-card" style="animation-delay:0.25s;">
+      <span class="brand-tag ambas-tag">CRÉDITO + CUENTA</span>
+      <div class="discount ambas-c">20%</div>
+      <div class="promo-title">Dto. en Rotisería y Panadería</div>
+      <div class="detail-row"><span class="icon">🏪</span><span class="detail-text"><span class="detail-label">Canal:</span> Presencial + Web</span></div>
+      <div class="detail-row"><span class="icon">💰</span><span class="detail-text"><span class="detail-label">Tope:</span> $5.000</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== VIERNES ==================== -->
+<section class="day-section" id="vie">
+  <div class="day-header"><div class="day-badge">Viernes</div><div class="day-info">1 promoción</div></div>
+  <div class="promo-cards-grid">
+    <div class="promo-card ambas full-width anim-card" style="animation-delay:0.1s;">
+      <span class="brand-tag ambas-tag">CRÉDITO + CUENTA</span>
+      <div class="discount ambas-c">20%</div>
+      <div class="promo-title">Dto. en Rotisería y Panadería</div>
+      <div class="detail-row"><span class="icon">🏪</span><span class="detail-text"><span class="detail-label">Canal:</span> Presencial + Web</span></div>
+      <div class="detail-row"><span class="icon">💰</span><span class="detail-text"><span class="detail-label">Tope:</span> $5.000</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SÁBADO / DOMINGO ==================== -->
+<section class="day-section" id="sab">
+  <div class="day-header"><div class="day-badge">Sáb / Dom</div><div class="day-info">Solo promos permanentes</div></div>
+  <div class="no-promo anim-card" style="animation-delay:0.05s;">Solo aplican <span class="only-perm">💳 Cuotas Sin Interés permanentes (ver arriba)</span></div>
+</section>
+
+<!-- ==================== CUPONES SEGMENTADOS ==================== -->
+<section class="day-section" id="cup">
+  <div class="day-header"><div class="day-badge cup-badge">🎫 Cupones Segmentados</div><div class="day-info">CencoPay Crédito · Todos los días</div></div>
+
+  <div class="promo-card credito anim-card" style="animation-delay:0.1s;">
+    <span class="brand-tag credito-tag">CRÉDITO · CUPÓN</span>
+    <div class="promo-title">Cupones personalizados según perfil del cliente</div>
+    <div class="detail-row"><span class="icon">🏪</span><span class="detail-text"><span class="detail-label">Canal:</span> Presencial + Web (cumpleaños solo presencial)</span></div>
+    <table class="csi-table">
+      <thead><tr><th style="text-align:left;">Tipo</th><th>Dto.</th><th>Cuotas</th><th style="text-align:left;">Aplica</th></tr></thead>
+      <tbody>
+        <tr><td class="cat-name">🎉 Primera compra</td><td class="csi-num">30%</td><td>3 CSI</td><td class="cat-name">Toda la compra</td></tr>
+        <tr><td class="cat-name">🎂 Cumpleaños</td><td class="csi-num">40%</td><td>3 CSI</td><td class="cat-name">Snacks, Bebidas, Fiambres, Quesos, Panadería, Elab. Propia, Descartables</td></tr>
+        <tr><td class="cat-name">🔄 Reactivación</td><td class="csi-num">30%</td><td>3 CSI</td><td class="cat-name">Galletitas, Beb. sin alcohol, Perfumería, Limpieza</td></tr>
+        <tr><td class="cat-name">🔄 Reactivación</td><td class="csi-num">25%</td><td>3 CSI</td><td class="cat-name">Toda la compra</td></tr>
+        <tr><td class="cat-name">🔄 Reactivación</td><td class="csi-num">20%</td><td>12 CSI</td><td class="cat-name">Electrodomésticos</td></tr>
+        <tr><td class="cat-name">🔄 Reactivación</td><td class="csi-num">15%</td><td>12 CSI</td><td class="cat-name">Electrodomésticos</td></tr>
+        <tr><td class="cat-name">🔄 Reactivación</td><td class="csi-num">—</td><td>18 CSI</td><td class="cat-name">Electrodomésticos (compras ≥$200.000)</td></tr>
+        <tr><td class="cat-name">🧾 Últimas cuotas</td><td class="csi-num">—</td><td>12 CSI</td><td class="cat-name">Electrodomésticos</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- EXCLUSIONES -->
+<div class="exclusions-section anim-card" id="exclusiones" style="animation-delay:0.1s;">
+  <h3>⚠️ Exclusiones Estándar</h3>
+  <p>NO incluye: <b>Electrodomésticos</b>, <b>Rodados</b>, <b>Carnes</b>, Bolsas, Envases, Garantías ni Bodegas (<b>Chandon</b>, <b>Terrazas de los Andes</b>, <b>La Rural</b>, <b>Rutini</b>, <b>Catena Zapata</b>, <b>Leoncio Arizu</b>, <b>Valmont</b>, <b>Latitud 33</b>, <b>Clos de los Siete</b>, <b>Barón B</b>, <b>Escorihuela Gascón</b>, <b>Mercier</b>, <b>Monteviejo</b>, <b>La Posta</b>, <b>Trumpeter</b>, <b>Luca</b>, <b>Luigi Bosca</b>, <b>33 Sur</b>, <b>El Enemigo</b>, <b>Álamos</b> y <b>Brik</b>).</p>
+</div>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="main-footer">
+  <div class="loc">DISCO · Loc 583 · Villa Allende</div>
+  <div style="margin-top:4px;">Vigencia: Junio 2026</div>
+  <div style="margin-top:2px;">Información sujeta a cambios. Consultá condiciones en sucursal.</div>
+</footer>
+
+</body>
+</html>
